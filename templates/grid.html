@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>H3 Grid Analysis - Octave Mettle</title>
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Outfit:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="/static/style.css">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+        }
+
+        #map {
+            height: 100vh;
+            width: 100%;
+        }
+
+        /* Back button top right */
+        .back-btn {
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            z-index: 9999;
+            background: rgba(20, 20, 40, 0.85);
+            backdrop-filter: blur(8px);
+            color: white;
+            padding: 10px 16px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-size: 14px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: 0.3s;
+        }
+
+        .back-btn:hover {
+            background: #4f46e5;
+        }
+
+        .overlay-bottom-left {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            z-index: 999;
+        }
+
+        .glass-panel {
+            background: rgba(20, 20, 40, 0.7);
+            backdrop-filter: blur(10px);
+            border-radius: 10px;
+            padding: 10px;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- BACK BUTTON TOP RIGHT -->
+    <a href="/" class="back-btn">
+        <i class="fas fa-arrow-left"></i> Back to Dashboad
+    </a>
+
+    <!-- MAP -->
+    <div id="map"></div>
+
+    <!-- Bottom info -->
+    <div class="overlay-bottom-left">
+        <div class="glass-panel">
+            <p style="font-size:12px;margin:0;">
+                Zoom in to increase resolution. Color shows store density.
+            </p>
+        </div>
+    </div>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="/static/grid.js"></script>
+
+</body>
+
+</html>
